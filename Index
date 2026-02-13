@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For My Chakkudu ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: linear-gradient(to right, #ff416c, #ff4b2b);
+            color: white;
+            overflow: hidden;
+        }
+        .container {
+            margin-top: 25%;
+            padding: 20px;
+        }
+        h1 {
+            font-size: 38px;
+        }
+        p {
+            font-size: 20px;
+        }
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 25px;
+            background: white;
+            color: #ff416c;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        #hiddenMessage {
+            display: none;
+            margin-top: 20px;
+            font-size: 22px;
+        }
+        .heart {
+            position: absolute;
+            color: pink;
+            animation: float 6s linear infinite;
+        }
+        @keyframes float {
+            0% { transform: translateY(100vh); }
+            100% { transform: translateY(-10vh); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Happy Valentine's Day 💖</h1>
+    <p>For My Beautiful Chakkudu ❤️</p>
